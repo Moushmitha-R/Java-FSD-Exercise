@@ -22,6 +22,10 @@ public class UserController {
     public UserController(UserService userService) {
         this.userService = userService;
     }
+    @GetMapping("/health")
+    public ResponseEntity<ApiResponse<String>> healthCheck() {
+        return ResponseEntity.ok(ApiResponse.success("Service is running", "OK"));
+    }
 
     @Operation(summary = "Register a new user")
     @PostMapping("/register")
