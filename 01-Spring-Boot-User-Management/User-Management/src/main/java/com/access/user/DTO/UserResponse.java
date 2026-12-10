@@ -1,7 +1,7 @@
 package com.access.user.DTO;
 
 public record UserResponse(
-        Integer id,
+        String id,
         String firstName,
         String lastName,
         String email,
